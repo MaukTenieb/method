@@ -28,14 +28,14 @@ jobs:
             echo "| File | Places to reread |"
             echo "|---|---|"
             for f in /tmp/p/*; do
-              n=$(python3 -I prose/prose-lint.py "$f" | tail -n1 | grep -o '^[0-9]*')
+              n=$(python3 -I prose/prose-lint.py "$f" | tail -n1 | grep -o '^[0-9]*' || true)
               echo "| $(basename "$f" | sed 's/--/\//') | ${n:-0} |"
             done
             echo
             echo "## Details"
             echo
             echo '```'
-            for f in /tmp/p/*; do python3 -I prose/prose-lint.py "$f" | sed "s#/tmp/p/##; s#--#/#" | grep -v "place(s) to reread"; done
+            for f in /tmp/p/*; do python3 -I prose/prose-lint.py "$f" | sed "s#/tmp/p/##; s#--#/#" | grep -v "place(s) to reread" || true; done
             echo '```'
           } > prose/report.md
       - name: Commit
