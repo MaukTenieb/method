@@ -1,4 +1,4 @@
-# Coherence — 2026-12-21 15:50 UTC
+# Coherence — 2026-12-28 16:58 UTC
 
 Public repositories of MaukTenieb, checked one by one.
 
@@ -463,6 +463,10 @@ Prose to reread:
 
 ## korhotube
 
+Medium links:
+- .github/workflows/balayage.yml
+- releve/balayage.json
+- releve/navigateur.json
 Prose to reread:
 - README.md : 2 passages à relire
 Dead links:

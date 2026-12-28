@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21 15:50 UTC",
+ "checked": "2026-12-28 16:58 UTC",
  "repos": {
   "3615": {
    "archived": false,
@@ -509,7 +509,11 @@
    "archived": false,
    "rights": [],
    "names": [],
-   "medium": [],
+   "medium": [
+    ".github/workflows/balayage.yml",
+    "releve/balayage.json",
+    "releve/navigateur.json"
+   ],
    "prose": [
     "README.md : 2 passages à relire"
    ],
