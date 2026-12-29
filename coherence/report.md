@@ -1,11 +1,11 @@
-# Coherence — 2026-12-28 16:58 UTC
+# Coherence — 2026-12-29 22:10 UTC
 
 Public repositories of MaukTenieb, checked one by one.
 
 ## 3615
 
 Prose to reread:
-- README.md : 2 passages à relire
+- README.md : 1 passages à relire
 - .claude/skills/improve-animations/AUDIT.md : 52 passages à relire
 - .claude/skills/improve-animations/PLAN-TEMPLATE.md : 7 passages à relire
 - .claude/skills/improve-animations/SKILL.md : 58 passages à relire
@@ -71,7 +71,7 @@ Prose to reread:
 ## MaukTenieb
 
 Prose to reread:
-- README.md : 7 passages à relire
+- README.md : 6 passages à relire
 
 ## Photofauna
 
@@ -296,7 +296,7 @@ Prose to reread:
 - README.md : 3 passages à relire
 - METHOD.md : 5 passages à relire
 - veille/PROMPT.md : 5 passages à relire
-- data/derniere-veille.md : 1 passages à relire
+- data/derniere-veille.md : 4 passages à relire
 Dead links:
 - https://github.com/sameraslan/recmyrecord → 404
 
@@ -386,18 +386,16 @@ Prose to reread:
 
 ## kabine
 
-Rights:
-- LICENSE absent
 Prose to reread:
 - README.md : 7 passages à relire
-- SUIVI.md : 37 passages à relire
+- SUIVI.md : 39 passages à relire
 - outils/prompts-midjourney.md : 3 passages à relire
 - preuves/PROTOCOLE.md : 13 passages à relire
 
 ## katabase
 
 Prose to reread:
-- README.md : 4 passages à relire
+- README.md : 3 passages à relire
 - .claude/skills/ponytail-review/SKILL.md : 36 passages à relire
 - .claude/skills/impeccable/SKILL.md : 50 passages à relire
 - .claude/skills/impeccable/reference/layout.md : 23 passages à relire
@@ -468,7 +466,7 @@ Medium links:
 - releve/balayage.json
 - releve/navigateur.json
 Prose to reread:
-- README.md : 2 passages à relire
+- README.md : 1 passages à relire
 Dead links:
 - https://you.github.io → 404
 
