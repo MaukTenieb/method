@@ -1,9 +1,7 @@
-# Every Monday: prose-lint.py on the README and llms.txt of every MaukTenieb repo; the result goes to prose/report.md.
+# Started by hand: prose-lint.py on the README and llms.txt of every MaukTenieb repo; the result goes to prose/report.md.
 name: prose
 
 on:
-  schedule:
-    - cron: "37 7 * * 1"   # Monday, 7:37 UTC
   workflow_dispatch:
 
 permissions:

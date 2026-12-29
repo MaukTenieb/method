@@ -1,9 +1,7 @@
-# Every Monday: coherence/check.py reads every public MaukTenieb repo (rights, retired names, Medium links, prose, dead links); the result goes to coherence/report.md and coherence/report.json.
+# Started by hand: coherence/check.py reads every public MaukTenieb repo (rights, retired names, Medium links, prose, dead links); the result goes to coherence/report.md and coherence/report.json.
 name: coherence
 
 on:
-  schedule:
-    - cron: "23 6 * * 1"   # Monday, 6:23 UTC
   workflow_dispatch:
 
 permissions:
