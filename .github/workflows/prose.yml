@@ -43,4 +43,4 @@ jobs:
           git add prose/report.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "prose: report of $(date -u +%F)"
-          git push
+          git pull --rebase -q && git push
