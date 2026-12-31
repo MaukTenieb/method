@@ -62,7 +62,7 @@ Tant que la reconstitution-golem du site mythique d'Hervé Delboy [un classique 
 
 — […] Attends. Mais putain, à la fin. Qui est qui ?!
 
-— Allons... Mauk Tenieb : l'artiste. Unkle Maukie, c'est son Mask. Et faisons un peu de maths très bon marché hein. À la manière Parménide-Héraclite-Aristote-ou-ch'ais-pas-qui [l'art, la religion, la philosophie nomment, glissent, jugent...] : Honey Buzzard = Marumero = Limulus = Chrême ; Aube = Rosy Fingers ; Truce = ↑héé↑è↑e ; Malika = Quintina ; Naphta-Kerema = C7H5N3O6 = Plague of Justinian ; Aube = Maiden Call ; Cadaver Synod = Poisoned Well = Silent Pact ; Maukie = Silent Pact = Croisière Noire = Ts'ui Pên = dogXim ; Grand Colonel = Malika = Maukie ; Hátra Lövés = Croisière Noire = Honey Buzzard, et tout ça.
+— Allons... Mauk Tenieb : l'artiste. Unkle Maukie, c'est son Mask. Et faisons un peu de maths très bon marché hein. À la manière Parménide-Héraclite-Aristote-ou-ch'ais-pas-qui [l'art, la religion, la philosophie nomment, glissent, jugent...] : Honey Buzzard = Chrême = Ruzhyo-Bezdna = Ружьё-Бездна ; Aube = Rosy Fingers ; Truce = ↑héé↑è↑e ; Malika = Quintina ; Naphta-Kerema = C7H5N3O6 = Plague of Justinian ; Aube = Maiden Call ; Cadaver Synod = Poisoned Well = Silent Pact ; Maukie = Silent Pact = Croisière Noire = Ts'ui Pên = dogXim ; Grand Colonel = Malika = Maukie ; Hátra Lövés = Croisière Noire = Honey Buzzard, et tout ça.
 
 […] William Burroughs + Jorge Luis Borges + Georges Dumézil + Michael Heiser + KW Jeter + György Lukács + Evald Ilyenkov = ta p'tite sœur en bikini de pétrole. Flammes vives. Elle joue du hard bop à l'accordéon, et des serpents bioluminescents, et des flamants roses jaillissent hors d'elle hein.
 
@@ -132,7 +132,7 @@ As long as the golem-reconstruction of Hervé Delboy's mythical site [a classic 
 
 — […] Wait. Who the fuck is who?
 
-— Come on. Mauk Tenieb: the artist. Unkle Maukie is his Mask. And let's do some Parmenides-Heraclitus-Aristotle-whoever mathema-shit [art, religion, philosophy name, slide, judge...]: Honey Buzzard = Marumero = Limulus = Chrême; Aube = Rosy Fingers; Truce = ↑héé↑è↑e; Malika = Quintina; Naphta-Kerema = C7H5N3O6 = Plague of Justinian; Aube = Maiden Call; Cadaver Synod = Poisoned Well = Silent Pact; Maukie = Silent Pact = Croisière Noire = Ts'ui Pên = dogXim; Grand Colonel = Malika = Maukie; Hátra Lövés = Croisière Noire = Honey Buzzard, and so forth.
+— Come on. Mauk Tenieb: the artist. Unkle Maukie is his Mask. And let's do some Parmenides-Heraclitus-Aristotle-whoever mathema-shit [art, religion, philosophy name, slide, judge...]: Honey Buzzard = Chrême = Ruzhyo-Bezdna = Ружьё-Бездна; Aube = Rosy Fingers; Truce = ↑héé↑è↑e; Malika = Quintina; Naphta-Kerema = C7H5N3O6 = Plague of Justinian; Aube = Maiden Call; Cadaver Synod = Poisoned Well = Silent Pact; Maukie = Silent Pact = Croisière Noire = Ts'ui Pên = dogXim; Grand Colonel = Malika = Maukie; Hátra Lövés = Croisière Noire = Honey Buzzard, and so forth.
 
 
 […] William Burroughs + Jorge Luis Borges + Georges Dumézil + Michael Heiser + KW Jeter + György Lukács + Evald Ilyenkov = your lil' sister in a petroleum bikini. In flames. Playing hard bop accordion with bioluminescent snakes and pink flamingos rushing out of her.
